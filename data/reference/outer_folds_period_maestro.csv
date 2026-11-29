@@ -1,0 +1,359 @@
+sample_id,label,outer_fold
+0,Late / Post-Romantic,3
+1,Late / Post-Romantic,0
+2,Late / Post-Romantic,3
+3,Late / Post-Romantic,0
+4,Romantic,4
+5,Late / Post-Romantic,3
+6,Late / Post-Romantic,1
+7,Baroque,3
+8,Impressionist,1
+9,Baroque,2
+10,Romantic,1
+11,Classical,1
+12,Late / Post-Romantic,4
+13,Baroque,1
+14,Romantic,4
+15,Late / Post-Romantic,0
+16,Late / Post-Romantic,0
+17,Romantic,2
+18,Romantic,3
+19,Romantic,0
+20,Late / Post-Romantic,4
+21,Romantic,2
+22,Late / Post-Romantic,2
+23,Classical,2
+24,Romantic,1
+25,Late / Post-Romantic,1
+26,Impressionist,1
+27,Impressionist,2
+28,Romantic,1
+29,Classical,2
+30,Classical,3
+31,Romantic,1
+32,Late / Post-Romantic,0
+33,Baroque,2
+34,Late / Post-Romantic,3
+35,Late / Post-Romantic,4
+36,Late / Post-Romantic,4
+37,Romantic,4
+38,Romantic,2
+39,Late / Post-Romantic,4
+40,Impressionist,3
+41,Late / Post-Romantic,2
+42,Baroque,4
+43,Classical,3
+44,Classical,2
+45,Impressionist,2
+46,Late / Post-Romantic,3
+47,Baroque,3
+48,Romantic,4
+49,Late / Post-Romantic,3
+50,Romantic,2
+51,Romantic,4
+52,Romantic,2
+53,Baroque,0
+54,Romantic,2
+55,Romantic,2
+56,Romantic,4
+57,Romantic,4
+58,Baroque,4
+59,Romantic,3
+60,Baroque,1
+61,Romantic,1
+62,Baroque,2
+63,Romantic,0
+64,Romantic,3
+65,Romantic,3
+66,Impressionist,0
+67,Impressionist,4
+68,Baroque,1
+69,Baroque,4
+70,Late / Post-Romantic,2
+71,Late / Post-Romantic,3
+72,Romantic,1
+73,Romantic,2
+74,Baroque,4
+75,Baroque,0
+76,Baroque,3
+77,Impressionist,0
+78,Romantic,3
+79,Baroque,1
+80,Baroque,4
+81,Romantic,2
+82,Late / Post-Romantic,0
+83,Baroque,1
+84,Classical,4
+85,Baroque,0
+86,Classical,2
+87,Romantic,0
+88,Romantic,3
+89,Romantic,3
+90,Romantic,0
+91,Romantic,0
+92,Romantic,3
+93,Romantic,4
+94,Romantic,4
+95,Baroque,4
+96,Baroque,1
+97,Late / Post-Romantic,1
+98,Romantic,0
+99,Late / Post-Romantic,3
+100,Late / Post-Romantic,1
+101,Classical,3
+102,Romantic,4
+103,Romantic,2
+104,Baroque,0
+105,Baroque,3
+106,Romantic,0
+107,Late / Post-Romantic,0
+108,Romantic,4
+109,Romantic,1
+110,Romantic,3
+111,Late / Post-Romantic,3
+112,Baroque,0
+113,Impressionist,3
+114,Impressionist,0
+115,Impressionist,0
+116,Late / Post-Romantic,2
+117,Late / Post-Romantic,1
+118,Late / Post-Romantic,3
+119,Romantic,3
+120,Baroque,4
+121,Baroque,4
+122,Baroque,4
+123,Baroque,3
+124,Classical,4
+125,Late / Post-Romantic,0
+126,Romantic,1
+127,Romantic,0
+128,Romantic,4
+129,Romantic,2
+130,Baroque,0
+131,Baroque,1
+132,Classical,2
+133,Romantic,1
+134,Late / Post-Romantic,4
+135,Classical,4
+136,Classical,2
+137,Romantic,0
+138,Baroque,3
+139,Classical,0
+140,Classical,0
+141,Romantic,2
+142,Romantic,0
+143,Romantic,2
+144,Romantic,4
+145,Baroque,2
+146,Romantic,0
+147,Baroque,3
+148,Romantic,4
+149,Late / Post-Romantic,2
+150,Romantic,0
+151,Baroque,1
+152,Romantic,4
+153,Late / Post-Romantic,1
+154,Romantic,4
+155,Late / Post-Romantic,0
+156,Romantic,3
+157,Romantic,1
+158,Romantic,4
+159,Baroque,2
+160,Romantic,1
+161,Romantic,2
+162,Baroque,2
+163,Romantic,1
+164,Romantic,1
+165,Romantic,0
+166,Baroque,4
+167,Baroque,2
+168,Baroque,2
+169,Baroque,0
+170,Romantic,2
+171,Romantic,3
+172,Late / Post-Romantic,0
+173,Late / Post-Romantic,2
+174,Late / Post-Romantic,4
+175,Romantic,0
+176,Baroque,1
+177,Classical,1
+178,Romantic,0
+179,Romantic,2
+180,Impressionist,3
+181,Romantic,2
+182,Romantic,2
+183,Romantic,3
+184,Impressionist,1
+185,Romantic,3
+186,Late / Post-Romantic,2
+187,Romantic,3
+188,Romantic,4
+189,Classical,1
+190,Romantic,1
+191,Classical,3
+192,Romantic,1
+193,Classical,0
+194,Baroque,4
+195,Classical,4
+196,Late / Post-Romantic,2
+197,Classical,0
+198,Classical,4
+199,Romantic,2
+200,Late / Post-Romantic,1
+201,Baroque,1
+202,Baroque,1
+203,Late / Post-Romantic,1
+204,Romantic,4
+205,Baroque,3
+206,Romantic,4
+207,Romantic,1
+208,Baroque,4
+209,Romantic,2
+210,Baroque,1
+211,Romantic,0
+212,Late / Post-Romantic,3
+213,Romantic,2
+214,Romantic,2
+215,Romantic,4
+216,Romantic,0
+217,Romantic,0
+218,Romantic,1
+219,Romantic,0
+220,Romantic,1
+221,Romantic,1
+222,Romantic,4
+223,Romantic,1
+224,Romantic,3
+225,Classical,3
+226,Classical,1
+227,Romantic,1
+228,Impressionist,2
+229,Baroque,2
+230,Baroque,2
+231,Romantic,1
+232,Impressionist,4
+233,Baroque,4
+234,Baroque,3
+235,Romantic,4
+236,Romantic,3
+237,Baroque,1
+238,Romantic,2
+239,Romantic,0
+240,Late / Post-Romantic,2
+241,Late / Post-Romantic,3
+242,Romantic,1
+243,Baroque,1
+244,Romantic,1
+245,Late / Post-Romantic,1
+246,Romantic,2
+247,Romantic,2
+248,Romantic,3
+249,Classical,4
+250,Romantic,1
+251,Baroque,0
+252,Baroque,2
+253,Late / Post-Romantic,1
+254,Late / Post-Romantic,2
+255,Late / Post-Romantic,2
+256,Baroque,3
+257,Romantic,2
+258,Classical,1
+259,Impressionist,3
+260,Romantic,0
+261,Baroque,3
+262,Baroque,0
+263,Romantic,0
+264,Romantic,4
+265,Romantic,0
+266,Romantic,1
+267,Baroque,0
+268,Romantic,4
+269,Romantic,3
+270,Romantic,4
+271,Romantic,2
+272,Romantic,0
+273,Baroque,0
+274,Late / Post-Romantic,4
+275,Classical,0
+276,Romantic,0
+277,Baroque,3
+278,Late / Post-Romantic,0
+279,Late / Post-Romantic,0
+280,Romantic,1
+281,Romantic,1
+282,Baroque,3
+283,Romantic,3
+284,Classical,0
+285,Baroque,0
+286,Classical,1
+287,Baroque,2
+288,Romantic,3
+289,Romantic,1
+290,Romantic,0
+291,Romantic,3
+292,Impressionist,1
+293,Romantic,3
+294,Romantic,4
+295,Romantic,2
+296,Romantic,4
+297,Romantic,3
+298,Romantic,1
+299,Baroque,2
+300,Romantic,0
+301,Romantic,4
+302,Baroque,2
+303,Romantic,3
+304,Romantic,0
+305,Baroque,3
+306,Romantic,3
+307,Baroque,0
+308,Baroque,3
+309,Romantic,3
+310,Romantic,4
+311,Baroque,2
+312,Romantic,3
+313,Baroque,1
+314,Romantic,2
+315,Romantic,4
+316,Romantic,0
+317,Romantic,3
+318,Baroque,4
+319,Late / Post-Romantic,4
+320,Romantic,1
+321,Romantic,4
+322,Baroque,0
+323,Baroque,0
+324,Romantic,0
+325,Romantic,3
+326,Classical,3
+327,Late / Post-Romantic,4
+328,Baroque,0
+329,Romantic,2
+330,Baroque,4
+331,Romantic,1
+332,Romantic,3
+333,Late / Post-Romantic,2
+334,Late / Post-Romantic,1
+335,Late / Post-Romantic,1
+336,Romantic,0
+337,Impressionist,4
+338,Classical,2
+339,Baroque,2
+340,Baroque,1
+341,Romantic,2
+342,Romantic,3
+343,Romantic,2
+344,Late / Post-Romantic,4
+345,Late / Post-Romantic,1
+346,Baroque,3
+347,Romantic,0
+348,Baroque,2
+349,Late / Post-Romantic,4
+350,Romantic,2
+351,Romantic,4
+352,Baroque,4
+353,Late / Post-Romantic,0
+354,Impressionist,4
+355,Romantic,0
+356,Romantic,3
+357,Romantic,1

@@ -1,0 +1,326 @@
+# Inclusion study on ASAP, composer classification: theta_1 and theta_2, with only the
+# listed descriptor families (ablation_mode: only), on the folds of the published runs, tuned as
+# they were. Each family alone (onlyA-onlyJ), then C+F+I (the families with relatively high mean
+# |SHAP| on all three datasets, Sec. IV-D) and D+F+H+I (the four with the largest total |SHAP| on
+# all three datasets). The campaign name states the families; tuning stops if it does not.
+# Tune: python -m run.run_hypopt -f experiments/inclusion_asap.yaml
+# Evaluate: python -m run.eval_study -f experiments/inclusion_asap.yaml
+campaign_name: 301_Xgb_weighted_onlyA
+convention:
+- campaign_name
+- data_params__source
+- data_params__class_type
+- data_params__feature_set
+- data_params__nw_features
+config_map:
+  301_Xgb_weighted_onlyA: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyB: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyC: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyD: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyE: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyF: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyG: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyH: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyI: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyJ: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyCFI: inclusion_Xgb_weighted.yaml
+  301_Xgb_weighted_onlyDFHI: inclusion_Xgb_weighted.yaml
+experiments:
+# theta_1, theta = (1, 0, discrt(0.001)), only family A (Size and density)
+- campaign_name: 301_Xgb_weighted_onlyA
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - A_scale_density
+# theta_2, theta = (1, 1, discrt(0.125)), only family A (Size and density)
+- campaign_name: 301_Xgb_weighted_onlyA
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - A_scale_density
+# theta_1, theta = (1, 0, discrt(0.001)), only family B (Edge-weight distributions)
+- campaign_name: 301_Xgb_weighted_onlyB
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - B_transition_weights
+# theta_2, theta = (1, 1, discrt(0.125)), only family B (Edge-weight distributions)
+- campaign_name: 301_Xgb_weighted_onlyB
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - B_transition_weights
+# theta_1, theta = (1, 0, discrt(0.001)), only family C (Persistence and self-loops)
+- campaign_name: 301_Xgb_weighted_onlyC
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - C_self_loop_persistence
+# theta_2, theta = (1, 1, discrt(0.125)), only family C (Persistence and self-loops)
+- campaign_name: 301_Xgb_weighted_onlyC
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - C_self_loop_persistence
+# theta_1, theta = (1, 0, discrt(0.001)), only family D (Degree, strength, selectivity)
+- campaign_name: 301_Xgb_weighted_onlyD
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - D_degree_strength
+# theta_2, theta = (1, 1, discrt(0.125)), only family D (Degree, strength, selectivity)
+- campaign_name: 301_Xgb_weighted_onlyD
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - D_degree_strength
+# theta_1, theta = (1, 0, discrt(0.001)), only family E (Components and flow)
+- campaign_name: 301_Xgb_weighted_onlyE
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - E_recurrence_connectivity
+# theta_2, theta = (1, 1, discrt(0.125)), only family E (Components and flow)
+- campaign_name: 301_Xgb_weighted_onlyE
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - E_recurrence_connectivity
+# theta_1, theta = (1, 0, discrt(0.001)), only family F (Closure and motifs)
+- campaign_name: 301_Xgb_weighted_onlyF
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - F_closure_motifs
+# theta_2, theta = (1, 1, discrt(0.125)), only family F (Closure and motifs)
+- campaign_name: 301_Xgb_weighted_onlyF
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - F_closure_motifs
+# theta_1, theta = (1, 0, discrt(0.001)), only family G (Distances, efficiency, robustness)
+- campaign_name: 301_Xgb_weighted_onlyG
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - G_paths_robustness
+# theta_2, theta = (1, 1, discrt(0.125)), only family G (Distances, efficiency, robustness)
+- campaign_name: 301_Xgb_weighted_onlyG
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - G_paths_robustness
+# theta_1, theta = (1, 0, discrt(0.001)), only family H (Centrality and connectivity)
+- campaign_name: 301_Xgb_weighted_onlyH
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - H_centrality_assortativity
+# theta_2, theta = (1, 1, discrt(0.125)), only family H (Centrality and connectivity)
+- campaign_name: 301_Xgb_weighted_onlyH
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - H_centrality_assortativity
+# theta_1, theta = (1, 0, discrt(0.001)), only family I (Communities)
+- campaign_name: 301_Xgb_weighted_onlyI
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - I_communities
+# theta_2, theta = (1, 1, discrt(0.125)), only family I (Communities)
+- campaign_name: 301_Xgb_weighted_onlyI
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - I_communities
+# theta_1, theta = (1, 0, discrt(0.001)), only family J (Spectral and diffusion)
+- campaign_name: 301_Xgb_weighted_onlyJ
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - J_spectral_diffusion
+# theta_2, theta = (1, 1, discrt(0.125)), only family J (Spectral and diffusion)
+- campaign_name: 301_Xgb_weighted_onlyJ
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - J_spectral_diffusion
+# theta_1, theta = (1, 0, discrt(0.001)), only families C, F, I
+- campaign_name: 301_Xgb_weighted_onlyCFI
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - C_self_loop_persistence
+    - F_closure_motifs
+    - I_communities
+# theta_2, theta = (1, 1, discrt(0.125)), only families C, F, I
+- campaign_name: 301_Xgb_weighted_onlyCFI
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - C_self_loop_persistence
+    - F_closure_motifs
+    - I_communities
+# theta_1, theta = (1, 0, discrt(0.001)), only families D, F, H, I
+- campaign_name: 301_Xgb_weighted_onlyDFHI
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - D_degree_strength
+    - F_closure_motifs
+    - H_centrality_assortativity
+    - I_communities
+# theta_2, theta = (1, 1, discrt(0.125)), only families D, F, H, I
+- campaign_name: 301_Xgb_weighted_onlyDFHI
+  data_params:
+    source: asap
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: only
+    ablation_groups:
+    - D_degree_strength
+    - F_closure_motifs
+    - H_centrality_assortativity
+    - I_communities

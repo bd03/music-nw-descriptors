@@ -1,3 +1,12 @@
+data/archive/
+data/networks/
+data/input/tmp
+tmp/
+paramtune/
+*.DS_Store
+.idea/*
+
+### default python gitignore content
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

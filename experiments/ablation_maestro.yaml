@@ -1,0 +1,263 @@
+# Ablation on MAESTRO, composer classification: theta_1 and theta_2, one descriptor family
+# removed at a time (Table III), in family order A-J.
+# Tune: python -m run.run_hypopt -f experiments/ablation_maestro.yaml
+# Evaluate: python -m run.eval_study -f experiments/ablation_maestro.yaml
+campaign_name: 202_Xgb_weighted_excA
+convention:
+- campaign_name
+- data_params__source
+- data_params__class_type
+- data_params__feature_set
+- data_params__nw_features
+config_map:
+  202_Xgb_weighted_excA: ablation_Xgb_weighted.yaml
+  202_Xgb_weighted_excB: ablation_Xgb_weighted.yaml
+  203_Xgb_weighted_excC: ablation_Xgb_weighted.yaml
+  202_Xgb_weighted_excD: ablation_Xgb_weighted.yaml
+  202_Xgb_weighted_excE: ablation_Xgb_weighted.yaml
+  205_Xgb_weighted_excF: ablation_Xgb_weighted.yaml
+  202_Xgb_weighted_excG: ablation_Xgb_weighted.yaml
+  202_Xgb_weighted_excH: ablation_Xgb_weighted.yaml
+  204_Xgb_weighted_excI: ablation_Xgb_weighted.yaml
+  202_Xgb_weighted_excJ: ablation_Xgb_weighted.yaml
+experiments:
+# theta_1, theta = (1, 0, discrt(0.001)), without family A (Size and density)
+- campaign_name: 202_Xgb_weighted_excA
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - A_scale_density
+# theta_2, theta = (1, 1, discrt(0.125)), without family A (Size and density)
+- campaign_name: 202_Xgb_weighted_excA
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - A_scale_density
+# theta_1, theta = (1, 0, discrt(0.001)), without family B (Edge-weight distributions)
+- campaign_name: 202_Xgb_weighted_excB
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - B_transition_weights
+# theta_2, theta = (1, 1, discrt(0.125)), without family B (Edge-weight distributions)
+- campaign_name: 202_Xgb_weighted_excB
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - B_transition_weights
+# theta_1, theta = (1, 0, discrt(0.001)), without family C (Persistence and self-loops)
+- campaign_name: 203_Xgb_weighted_excC
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - C_self_loop_persistence
+# theta_2, theta = (1, 1, discrt(0.125)), without family C (Persistence and self-loops)
+- campaign_name: 203_Xgb_weighted_excC
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - C_self_loop_persistence
+# theta_1, theta = (1, 0, discrt(0.001)), without family D (Degree, strength, selectivity)
+- campaign_name: 202_Xgb_weighted_excD
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - D_degree_strength
+# theta_2, theta = (1, 1, discrt(0.125)), without family D (Degree, strength, selectivity)
+- campaign_name: 202_Xgb_weighted_excD
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - D_degree_strength
+# theta_1, theta = (1, 0, discrt(0.001)), without family E (Components and flow)
+- campaign_name: 202_Xgb_weighted_excE
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - E_recurrence_connectivity
+# theta_2, theta = (1, 1, discrt(0.125)), without family E (Components and flow)
+- campaign_name: 202_Xgb_weighted_excE
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - E_recurrence_connectivity
+# theta_1, theta = (1, 0, discrt(0.001)), without family F (Closure and motifs)
+- campaign_name: 205_Xgb_weighted_excF
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - F_closure_motifs
+# theta_2, theta = (1, 1, discrt(0.125)), without family F (Closure and motifs)
+- campaign_name: 205_Xgb_weighted_excF
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - F_closure_motifs
+# theta_1, theta = (1, 0, discrt(0.001)), without family G (Distances, efficiency, robustness)
+- campaign_name: 202_Xgb_weighted_excG
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - G_paths_robustness
+# theta_2, theta = (1, 1, discrt(0.125)), without family G (Distances, efficiency, robustness)
+- campaign_name: 202_Xgb_weighted_excG
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - G_paths_robustness
+# theta_1, theta = (1, 0, discrt(0.001)), without family H (Centrality and connectivity)
+- campaign_name: 202_Xgb_weighted_excH
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - H_centrality_assortativity
+# theta_2, theta = (1, 1, discrt(0.125)), without family H (Centrality and connectivity)
+- campaign_name: 202_Xgb_weighted_excH
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - H_centrality_assortativity
+# theta_1, theta = (1, 0, discrt(0.001)), without family I (Communities)
+- campaign_name: 204_Xgb_weighted_excI
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - I_communities
+# theta_2, theta = (1, 1, discrt(0.125)), without family I (Communities)
+- campaign_name: 204_Xgb_weighted_excI
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - I_communities
+# theta_1, theta = (1, 0, discrt(0.001)), without family J (Spectral and diffusion)
+- campaign_name: 202_Xgb_weighted_excJ
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - J_spectral_diffusion
+# theta_2, theta = (1, 1, discrt(0.125)), without family J (Spectral and diffusion)
+- campaign_name: 202_Xgb_weighted_excJ
+  data_params:
+    source: maestro
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+    ablation_mode: exclude
+    ablation_groups:
+    - J_spectral_diffusion

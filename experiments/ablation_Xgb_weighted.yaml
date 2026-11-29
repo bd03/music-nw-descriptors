@@ -1,0 +1,10 @@
+# Configuration of the ablation experiments (campaigns 202-205_Xgb_weighted_exc*).
+# config_default.yaml holds the paper's protocol; this file sets the XGBoost threads used during
+# tuning (the main runs used 4, the ablation runs 10) and the study folder. The campaign files set
+# the campaign name, and the descriptor families, per experiment.
+campaign_name: 202_Xgb_weighted_excA
+model_params:
+  xgb_params:
+    n_jobs: 10
+hypopt_params:
+  study_loc: ./paramtune/ablations/

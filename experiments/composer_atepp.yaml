@@ -1,0 +1,196 @@
+# Composer classification on ATEPP: the 20 network configurations, in the row order of Table II.
+# Names: delta = none -> chordify_..._wo_dur, vertex -> chordify_..._w_dur,
+# discrt(D) -> chordify_discretized_D; o = 0 (pitch classes only) -> _pc_only;
+# r = 1 (rests kept) -> _w_rest, r = 0 -> _wo_rest.
+# Tune: python -m run.run_hypopt -f experiments/composer_atepp.yaml
+# Evaluate: python -m run.eval_study -f experiments/composer_atepp.yaml
+campaign_name: 102_Xgb_weighted
+convention:
+- campaign_name
+- data_params__source
+- data_params__class_type
+- data_params__feature_set
+- data_params__nw_features
+config_map:
+  102_Xgb_weighted: 102_Xgb_weighted.yaml
+experiments:
+# theta = (0, 1, none)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify
+      case: wo_dur_wo_rest
+# theta = (1, 1, none)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify
+      case: wo_dur_w_rest
+# theta = (0, 0, none)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_pc_only
+      case: wo_dur_wo_rest
+# theta = (1, 0, none)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_pc_only
+      case: wo_dur_w_rest
+# theta = (0, 1, vertex)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify
+      case: w_dur_wo_rest
+# theta = (1, 1, vertex)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify
+      case: w_dur_w_rest
+# theta = (0, 0, vertex)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_pc_only
+      case: w_dur_wo_rest
+# theta = (1, 0, vertex)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_pc_only
+      case: w_dur_w_rest
+# theta = (0, 1, discrt(0.001))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001
+      case: wo_rest
+# theta = (1, 1, discrt(0.001))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001
+      case: w_rest
+# theta = (0, 0, discrt(0.001))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: wo_rest
+# theta = (1, 0, discrt(0.001)) (theta_1)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+# theta = (0, 1, discrt(0.125))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: wo_rest
+# theta = (1, 1, discrt(0.125)) (theta_2)
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125
+      case: w_rest
+# theta = (0, 0, discrt(0.125))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125_pc_only
+      case: wo_rest
+# theta = (1, 0, discrt(0.125))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_0.125_pc_only
+      case: w_rest
+# theta = (0, 1, discrt(1.0))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_1.0
+      case: wo_rest
+# theta = (1, 1, discrt(1.0))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_1.0
+      case: w_rest
+# theta = (0, 0, discrt(1.0))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_1.0_pc_only
+      case: wo_rest
+# theta = (1, 0, discrt(1.0))
+- campaign_name: 102_Xgb_weighted
+  data_params:
+    source: atepp
+    class_type: composer
+    feature_set: network
+    nw_features:
+    - nw_building_method: chordify_discretized_1.0_pc_only
+      case: w_rest

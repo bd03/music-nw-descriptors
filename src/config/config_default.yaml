@@ -1,0 +1,84 @@
+# Defaults follow the paper's protocol (Sec. IV-B): 5x5 nested CV, class-weighted loss, 20 tuning trials.
+# A config file or campaign entry may override any key below; an unknown key is an error.
+# operating modes:
+# hypopt: hyperparameter optimization
+# eval: evaluate a campaign comprised of several experiments
+mode: eval
+# campaign name; with the data parameters it forms the experiment and study names.
+campaign_name: default
+# root folder for saving results. actual dir will be named after the campaign or sim_name.
+# use hypopt_params>study_loc to set study params
+save_loc: './results/'
+
+# data set specification
+data_params:
+  source: atepp # atepp, maestro, asap, or another dataset (data/samples/<source>.csv, data/<source>_key_label_mapper.csv)
+  class_type: composer  # composer or period
+  # network configuration; the feature file is data/input/<source>_network_<nw_building_method>_<case>.csv
+  # chordify: case w_dur_w_rest, w_dur_wo_rest, wo_dur_w_rest, wo_dur_wo_rest (method chordify or chordify_pc_only); 
+  # chordify_discretized: method chordify_discretized_<delta>[_pc_only], case w_rest or wo_rest
+  nw_features:
+    - nw_building_method: chordify_discretized_0.001_pc_only
+      case: w_rest
+  threshold: 10 # eliminate classes with fewer samples than this.
+  feature_set: network # the network descriptors of the paper (the only option)
+  # Descriptor families, selected before CV. none: keep all enabled descriptors;
+  # exclude: remove the listed families (ablation); only: keep just the listed families (inclusion).
+  # Families: A_scale_density, B_transition_weights, C_self_loop_persistence,
+  # D_degree_strength, E_recurrence_connectivity, F_closure_motifs,
+  # G_paths_robustness, H_centrality_assortativity, I_communities, J_spectral_diffusion
+  # Q_quality_control is disabled in globals.py and is not a predictive study group.
+  # The campaign name must state the selection, as _excA or _onlyCFI (letters in any order of the
+  # groups, written sorted); tuning and evaluation stop otherwise, so studies are never reused for
+  # another selection. Rerun HPO using the same folds/budget.
+  ablation_mode: none
+  ablation_groups: [] # e.g. [I_communities] with ablation_mode: exclude or only
+
+# model specification
+model_params:
+  # model name. Xgb: XGBoost Classifier
+  name: Xgb
+  # tuning (run/hypopt_funs.py) and evaluation (run/eval_study.py) set the tuned values, the objective,
+  # eval_metric, n_estimators and early stopping; seed and n_jobs are taken from here.
+  xgb_params:
+    eta: 0.1
+    gamma: 0.5
+    max_depth: 6
+    min_child_weight: 7
+    subsample: 0.9
+    colsample_bytree: 1
+    colsample_bylevel: 1
+    colsample_bynode: 1
+    reg_lambda: 1
+    reg_alpha: 0
+    eval_metric: mlogloss
+    seed: 24081619
+    n_estimators: 2000
+    early_stopping_rounds: 100
+    enable_categorical: True
+    n_jobs: 4
+
+# training parameters
+train_params:
+  # nested cross-validation: stratified k-fold for the outer loop (generalization performance),
+  # stratified k-fold for the inner loop (hyperparameter selection and early stopping)
+  outer_n_repeats: 1
+  outer_n_folds: 5
+  outer_split_ratio: 0.8 # used only if outer_n_repeats = outer_n_folds = 1
+  rng_seed_outer: 230925
+  inner_n_repeats: 1
+  inner_n_folds: 5
+  inner_split_ratio: 0.8 # used only if inner_n_repeats = inner_n_folds = 1
+  rng_seed_inner: 290825
+  weighted_loss: True # class weights N/(K n_c) from the training labels
+
+hypopt_params:
+  n_trials: 20
+  n_jobs: 1 # trials run one at a time, so that the seeded sampler is reproducible
+  score: f1 # macro F1 on the inner validation folds; possible options: f1, acc, auc, loss
+  # the hyperparameters to be selected are defined in this function in run/hypopt_funs.py
+  func_name: xgb
+  study_loc: './paramtune/'
+  # seed of the TPE sampler; each study derives its own seed from it and the study name.
+  # The original runs used an unseeded sampler.
+  sampler_seed: 20260101

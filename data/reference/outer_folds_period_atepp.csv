@@ -1,0 +1,1595 @@
+sample_id,label,outer_fold
+0,Late / Post-Romantic,4
+1,Late / Post-Romantic,3
+2,Late / Post-Romantic,2
+3,Late / Post-Romantic,3
+4,Late / Post-Romantic,0
+5,Late / Post-Romantic,3
+6,Late / Post-Romantic,0
+7,Late / Post-Romantic,2
+8,Late / Post-Romantic,1
+9,Late / Post-Romantic,4
+10,Late / Post-Romantic,0
+11,Late / Post-Romantic,3
+12,Late / Post-Romantic,3
+13,Late / Post-Romantic,4
+14,Late / Post-Romantic,1
+15,Late / Post-Romantic,4
+16,Late / Post-Romantic,1
+17,Late / Post-Romantic,0
+18,Late / Post-Romantic,3
+19,Late / Post-Romantic,2
+20,Late / Post-Romantic,1
+21,Late / Post-Romantic,0
+22,Late / Post-Romantic,0
+23,Late / Post-Romantic,1
+24,Late / Post-Romantic,0
+25,Late / Post-Romantic,2
+26,Late / Post-Romantic,3
+27,Late / Post-Romantic,4
+28,Late / Post-Romantic,1
+29,Late / Post-Romantic,4
+30,Late / Post-Romantic,2
+31,Late / Post-Romantic,3
+32,Late / Post-Romantic,2
+33,Late / Post-Romantic,4
+34,Late / Post-Romantic,1
+35,Late / Post-Romantic,3
+36,Late / Post-Romantic,4
+37,Late / Post-Romantic,2
+38,Late / Post-Romantic,3
+39,Late / Post-Romantic,3
+40,Late / Post-Romantic,0
+41,Late / Post-Romantic,1
+42,Late / Post-Romantic,2
+43,Late / Post-Romantic,3
+44,Late / Post-Romantic,4
+45,Late / Post-Romantic,1
+46,Late / Post-Romantic,0
+47,Late / Post-Romantic,4
+48,Late / Post-Romantic,4
+49,Late / Post-Romantic,1
+50,Late / Post-Romantic,2
+51,Late / Post-Romantic,4
+52,Late / Post-Romantic,1
+53,Late / Post-Romantic,2
+54,Late / Post-Romantic,1
+55,Late / Post-Romantic,3
+56,Late / Post-Romantic,0
+57,Late / Post-Romantic,4
+58,Late / Post-Romantic,0
+59,Late / Post-Romantic,3
+60,Late / Post-Romantic,4
+61,Late / Post-Romantic,4
+62,Late / Post-Romantic,2
+63,Late / Post-Romantic,2
+64,Late / Post-Romantic,1
+65,Late / Post-Romantic,3
+66,Late / Post-Romantic,1
+67,Late / Post-Romantic,3
+68,Late / Post-Romantic,4
+69,Late / Post-Romantic,3
+70,Late / Post-Romantic,2
+71,Late / Post-Romantic,2
+72,Late / Post-Romantic,0
+73,Late / Post-Romantic,2
+74,Late / Post-Romantic,0
+75,Late / Post-Romantic,3
+76,Late / Post-Romantic,0
+77,Late / Post-Romantic,1
+78,Late / Post-Romantic,0
+79,Late / Post-Romantic,2
+80,Late / Post-Romantic,1
+81,Late / Post-Romantic,0
+82,Late / Post-Romantic,1
+83,Late / Post-Romantic,4
+84,Late / Post-Romantic,2
+85,Late / Post-Romantic,0
+86,Late / Post-Romantic,2
+87,Late / Post-Romantic,3
+88,Late / Post-Romantic,4
+89,Late / Post-Romantic,3
+90,Late / Post-Romantic,3
+91,Late / Post-Romantic,2
+92,Late / Post-Romantic,3
+93,Late / Post-Romantic,3
+94,Late / Post-Romantic,0
+95,Romantic,4
+96,Romantic,4
+97,Romantic,1
+98,Romantic,3
+99,Romantic,3
+100,Romantic,0
+101,Romantic,1
+102,Romantic,3
+103,Romantic,2
+104,Romantic,1
+105,Romantic,3
+106,Romantic,2
+107,Romantic,2
+108,Romantic,1
+109,Romantic,0
+110,Romantic,1
+111,Romantic,0
+112,Romantic,1
+113,Romantic,0
+114,Romantic,0
+115,Romantic,2
+116,Romantic,2
+117,Romantic,1
+118,Romantic,3
+119,Romantic,3
+120,Romantic,0
+121,Romantic,2
+122,Romantic,1
+123,Romantic,4
+124,Romantic,1
+125,Late / Post-Romantic,3
+126,Late / Post-Romantic,4
+127,Late / Post-Romantic,0
+128,Late / Post-Romantic,0
+129,Late / Post-Romantic,0
+130,Late / Post-Romantic,0
+131,Late / Post-Romantic,4
+132,Late / Post-Romantic,0
+133,Late / Post-Romantic,0
+134,Late / Post-Romantic,2
+135,Late / Post-Romantic,1
+136,Late / Post-Romantic,4
+137,Late / Post-Romantic,1
+138,Late / Post-Romantic,1
+139,Late / Post-Romantic,0
+140,Late / Post-Romantic,4
+141,Late / Post-Romantic,0
+142,Late / Post-Romantic,4
+143,Late / Post-Romantic,1
+144,Late / Post-Romantic,1
+145,Late / Post-Romantic,4
+146,Late / Post-Romantic,0
+147,Late / Post-Romantic,0
+148,Late / Post-Romantic,2
+149,Late / Post-Romantic,2
+150,Late / Post-Romantic,4
+151,Late / Post-Romantic,0
+152,Late / Post-Romantic,2
+153,Late / Post-Romantic,2
+154,Late / Post-Romantic,4
+155,Late / Post-Romantic,4
+156,Late / Post-Romantic,4
+157,Late / Post-Romantic,2
+158,Late / Post-Romantic,4
+159,Late / Post-Romantic,3
+160,Late / Post-Romantic,2
+161,Late / Post-Romantic,1
+162,Late / Post-Romantic,1
+163,Late / Post-Romantic,2
+164,Late / Post-Romantic,4
+165,Late / Post-Romantic,1
+166,Late / Post-Romantic,1
+167,Late / Post-Romantic,4
+168,Late / Post-Romantic,1
+169,Late / Post-Romantic,2
+170,Late / Post-Romantic,3
+171,Late / Post-Romantic,3
+172,Late / Post-Romantic,0
+173,Late / Post-Romantic,1
+174,Late / Post-Romantic,0
+175,Late / Post-Romantic,0
+176,Late / Post-Romantic,4
+177,Late / Post-Romantic,1
+178,Late / Post-Romantic,4
+179,Late / Post-Romantic,3
+180,Late / Post-Romantic,0
+181,Late / Post-Romantic,2
+182,Late / Post-Romantic,0
+183,Late / Post-Romantic,2
+184,Late / Post-Romantic,0
+185,Late / Post-Romantic,4
+186,Late / Post-Romantic,1
+187,Late / Post-Romantic,1
+188,Romantic,0
+189,Romantic,4
+190,Romantic,1
+191,Romantic,0
+192,Romantic,4
+193,Romantic,3
+194,Romantic,2
+195,Romantic,2
+196,Romantic,3
+197,Romantic,1
+198,Romantic,4
+199,Romantic,3
+200,Romantic,4
+201,Romantic,0
+202,Romantic,3
+203,Romantic,0
+204,Romantic,0
+205,Romantic,4
+206,Romantic,0
+207,Romantic,0
+208,Romantic,0
+209,Romantic,4
+210,Romantic,1
+211,Romantic,1
+212,Romantic,0
+213,Romantic,3
+214,Romantic,4
+215,Romantic,3
+216,Romantic,2
+217,Romantic,4
+218,Romantic,2
+219,Romantic,3
+220,Romantic,2
+221,Romantic,2
+222,Romantic,4
+223,Romantic,4
+224,Romantic,0
+225,Romantic,1
+226,Romantic,0
+227,Romantic,0
+228,Romantic,0
+229,Romantic,4
+230,Romantic,3
+231,Romantic,1
+232,Romantic,1
+233,Romantic,0
+234,Romantic,1
+235,Romantic,0
+236,Romantic,2
+237,Romantic,0
+238,Romantic,3
+239,Romantic,2
+240,Romantic,4
+241,Romantic,0
+242,Romantic,1
+243,Romantic,1
+244,Romantic,4
+245,Romantic,2
+246,Romantic,1
+247,Romantic,1
+248,Romantic,2
+249,Romantic,1
+250,Romantic,1
+251,Romantic,2
+252,Romantic,0
+253,Romantic,3
+254,Romantic,3
+255,Romantic,3
+256,Romantic,1
+257,Romantic,4
+258,Romantic,2
+259,Romantic,1
+260,Romantic,3
+261,Romantic,4
+262,Romantic,4
+263,Romantic,3
+264,Romantic,4
+265,Romantic,3
+266,Romantic,3
+267,Romantic,0
+268,Romantic,0
+269,Romantic,0
+270,Romantic,0
+271,Romantic,1
+272,Romantic,2
+273,Romantic,1
+274,Romantic,3
+275,Romantic,3
+276,Romantic,2
+277,Romantic,1
+278,Romantic,4
+279,Romantic,4
+280,Romantic,2
+281,Romantic,4
+282,Romantic,1
+283,Romantic,4
+284,Romantic,3
+285,Romantic,0
+286,Romantic,2
+287,Romantic,4
+288,Romantic,0
+289,Romantic,0
+290,Romantic,4
+291,Romantic,3
+292,Romantic,0
+293,Romantic,3
+294,Romantic,1
+295,Romantic,1
+296,Romantic,3
+297,Romantic,0
+298,Romantic,3
+299,Romantic,1
+300,Romantic,4
+301,Romantic,1
+302,Romantic,4
+303,Romantic,2
+304,Romantic,0
+305,Romantic,3
+306,Romantic,3
+307,Romantic,1
+308,Baroque,2
+309,Baroque,0
+310,Baroque,4
+311,Baroque,4
+312,Baroque,3
+313,Baroque,3
+314,Baroque,3
+315,Baroque,3
+316,Baroque,1
+317,Baroque,3
+318,Baroque,2
+319,Baroque,3
+320,Baroque,3
+321,Baroque,2
+322,Baroque,2
+323,Baroque,4
+324,Baroque,1
+325,Baroque,2
+326,Baroque,0
+327,Baroque,4
+328,Baroque,4
+329,Baroque,4
+330,Baroque,3
+331,Baroque,1
+332,Baroque,2
+333,Baroque,0
+334,Baroque,4
+335,Baroque,4
+336,Baroque,0
+337,Baroque,0
+338,Baroque,1
+339,Baroque,0
+340,Baroque,4
+341,Baroque,3
+342,Baroque,3
+343,Baroque,0
+344,Baroque,0
+345,Baroque,0
+346,Baroque,2
+347,Baroque,3
+348,Baroque,1
+349,Baroque,4
+350,Baroque,0
+351,Baroque,4
+352,Baroque,0
+353,Baroque,4
+354,Baroque,3
+355,Baroque,3
+356,Baroque,4
+357,Baroque,0
+358,Baroque,3
+359,Baroque,1
+360,Baroque,0
+361,Baroque,1
+362,Baroque,1
+363,Baroque,0
+364,Baroque,4
+365,Baroque,2
+366,Baroque,2
+367,Baroque,3
+368,Baroque,1
+369,Baroque,2
+370,Baroque,3
+371,Baroque,0
+372,Baroque,3
+373,Baroque,2
+374,Baroque,1
+375,Baroque,1
+376,Baroque,1
+377,Baroque,0
+378,Baroque,2
+379,Baroque,4
+380,Baroque,0
+381,Baroque,1
+382,Baroque,4
+383,Baroque,2
+384,Baroque,3
+385,Baroque,1
+386,Baroque,2
+387,Baroque,4
+388,Baroque,0
+389,Baroque,0
+390,Baroque,3
+391,Baroque,1
+392,Baroque,3
+393,Baroque,4
+394,Baroque,2
+395,Baroque,4
+396,Baroque,0
+397,Baroque,3
+398,Baroque,2
+399,Baroque,1
+400,Baroque,1
+401,Baroque,2
+402,Baroque,4
+403,Baroque,4
+404,Baroque,2
+405,Baroque,2
+406,Baroque,3
+407,Baroque,4
+408,Baroque,2
+409,Baroque,0
+410,Baroque,4
+411,Baroque,1
+412,Baroque,4
+413,Baroque,3
+414,Baroque,0
+415,Baroque,0
+416,Baroque,1
+417,Baroque,0
+418,Baroque,2
+419,Baroque,1
+420,Baroque,0
+421,Baroque,0
+422,Baroque,4
+423,Baroque,2
+424,Baroque,3
+425,Baroque,2
+426,Baroque,0
+427,Baroque,0
+428,Baroque,0
+429,Baroque,0
+430,Baroque,1
+431,Baroque,2
+432,Baroque,3
+433,Baroque,4
+434,Baroque,0
+435,Baroque,1
+436,Baroque,2
+437,Baroque,2
+438,Baroque,2
+439,Baroque,0
+440,Baroque,4
+441,Baroque,0
+442,Baroque,2
+443,Baroque,1
+444,Baroque,2
+445,Baroque,1
+446,Baroque,3
+447,Baroque,1
+448,Baroque,1
+449,Baroque,1
+450,Baroque,3
+451,Baroque,1
+452,Baroque,1
+453,Baroque,0
+454,Baroque,4
+455,Baroque,4
+456,Baroque,0
+457,Baroque,1
+458,Baroque,0
+459,Baroque,1
+460,Baroque,4
+461,Baroque,2
+462,Baroque,2
+463,Baroque,4
+464,Baroque,0
+465,Baroque,2
+466,Baroque,3
+467,Baroque,3
+468,Baroque,0
+469,Baroque,1
+470,Baroque,2
+471,Baroque,0
+472,Baroque,0
+473,Baroque,1
+474,Baroque,2
+475,Baroque,2
+476,Baroque,0
+477,Baroque,0
+478,Baroque,1
+479,Baroque,1
+480,Baroque,2
+481,Baroque,4
+482,Baroque,2
+483,Baroque,0
+484,Baroque,2
+485,Baroque,4
+486,Baroque,1
+487,Baroque,0
+488,Baroque,4
+489,Baroque,0
+490,Baroque,3
+491,Baroque,2
+492,Baroque,1
+493,Baroque,0
+494,Baroque,1
+495,Baroque,4
+496,Baroque,3
+497,Baroque,4
+498,Baroque,2
+499,Baroque,0
+500,Baroque,1
+501,Baroque,0
+502,Baroque,1
+503,Baroque,4
+504,Baroque,3
+505,Baroque,2
+506,Baroque,0
+507,Baroque,2
+508,Baroque,4
+509,Baroque,0
+510,Baroque,1
+511,Baroque,3
+512,Baroque,0
+513,Baroque,3
+514,Baroque,4
+515,Baroque,2
+516,Baroque,0
+517,Baroque,2
+518,Baroque,2
+519,Baroque,3
+520,Baroque,3
+521,Baroque,4
+522,Baroque,1
+523,Baroque,0
+524,Baroque,2
+525,Baroque,3
+526,Baroque,2
+527,Baroque,0
+528,Baroque,3
+529,Baroque,0
+530,Baroque,2
+531,Baroque,3
+532,Baroque,1
+533,Baroque,4
+534,Baroque,3
+535,Baroque,2
+536,Baroque,4
+537,Baroque,3
+538,Baroque,4
+539,Baroque,3
+540,Baroque,3
+541,Baroque,4
+542,Baroque,1
+543,Baroque,2
+544,Baroque,3
+545,Baroque,1
+546,Baroque,3
+547,Baroque,1
+548,Baroque,4
+549,Baroque,2
+550,Baroque,1
+551,Baroque,4
+552,Baroque,3
+553,Baroque,0
+554,Baroque,4
+555,Baroque,3
+556,Baroque,1
+557,Baroque,2
+558,Baroque,3
+559,Baroque,2
+560,Baroque,1
+561,Baroque,4
+562,Baroque,4
+563,Baroque,1
+564,Baroque,1
+565,Baroque,3
+566,Baroque,4
+567,Baroque,3
+568,Baroque,1
+569,Baroque,4
+570,Baroque,2
+571,Baroque,0
+572,Baroque,0
+573,Baroque,1
+574,Baroque,1
+575,Baroque,2
+576,Baroque,1
+577,Baroque,2
+578,Baroque,1
+579,Baroque,1
+580,Baroque,1
+581,Baroque,4
+582,Baroque,4
+583,Baroque,0
+584,Baroque,3
+585,Baroque,0
+586,Baroque,3
+587,Baroque,4
+588,Baroque,1
+589,Baroque,1
+590,Baroque,3
+591,Baroque,0
+592,Baroque,0
+593,Baroque,4
+594,Baroque,1
+595,Baroque,3
+596,Baroque,3
+597,Baroque,2
+598,Baroque,3
+599,Baroque,0
+600,Baroque,4
+601,Baroque,2
+602,Baroque,3
+603,Baroque,2
+604,Baroque,4
+605,Baroque,4
+606,Baroque,4
+607,Baroque,1
+608,Baroque,0
+609,Baroque,3
+610,Baroque,2
+611,Baroque,4
+612,Baroque,4
+613,Baroque,4
+614,Baroque,1
+615,Impressionist,0
+616,Impressionist,4
+617,Impressionist,0
+618,Impressionist,3
+619,Impressionist,0
+620,Impressionist,0
+621,Impressionist,2
+622,Impressionist,2
+623,Impressionist,3
+624,Impressionist,0
+625,Impressionist,3
+626,Impressionist,0
+627,Impressionist,2
+628,Impressionist,1
+629,Impressionist,3
+630,Impressionist,1
+631,Impressionist,1
+632,Impressionist,0
+633,Impressionist,4
+634,Impressionist,4
+635,Impressionist,3
+636,Impressionist,4
+637,Impressionist,2
+638,Impressionist,0
+639,Impressionist,0
+640,Impressionist,1
+641,Impressionist,4
+642,Impressionist,4
+643,Impressionist,2
+644,Impressionist,2
+645,Impressionist,2
+646,Late / Post-Romantic,3
+647,Late / Post-Romantic,4
+648,Late / Post-Romantic,2
+649,Late / Post-Romantic,0
+650,Late / Post-Romantic,4
+651,Late / Post-Romantic,2
+652,Late / Post-Romantic,0
+653,Late / Post-Romantic,4
+654,Late / Post-Romantic,3
+655,Late / Post-Romantic,0
+656,Late / Post-Romantic,4
+657,Late / Post-Romantic,2
+658,Late / Post-Romantic,1
+659,Late / Post-Romantic,4
+660,Late / Post-Romantic,2
+661,Late / Post-Romantic,4
+662,Late / Post-Romantic,3
+663,Late / Post-Romantic,2
+664,Late / Post-Romantic,1
+665,Late / Post-Romantic,4
+666,Late / Post-Romantic,2
+667,Late / Post-Romantic,3
+668,Late / Post-Romantic,2
+669,Late / Post-Romantic,1
+670,Late / Post-Romantic,0
+671,Late / Post-Romantic,3
+672,Late / Post-Romantic,2
+673,Late / Post-Romantic,1
+674,Late / Post-Romantic,2
+675,Late / Post-Romantic,0
+676,Late / Post-Romantic,1
+677,Late / Post-Romantic,4
+678,Late / Post-Romantic,3
+679,Late / Post-Romantic,3
+680,Late / Post-Romantic,2
+681,Late / Post-Romantic,1
+682,Late / Post-Romantic,3
+683,Impressionist,2
+684,Impressionist,4
+685,Impressionist,1
+686,Impressionist,2
+687,Impressionist,3
+688,Impressionist,4
+689,Impressionist,3
+690,Impressionist,3
+691,Impressionist,2
+692,Impressionist,2
+693,Impressionist,0
+694,Impressionist,1
+695,Impressionist,1
+696,Impressionist,1
+697,Impressionist,4
+698,Impressionist,3
+699,Impressionist,3
+700,Romantic,2
+701,Romantic,1
+702,Romantic,0
+703,Romantic,1
+704,Romantic,0
+705,Romantic,1
+706,Romantic,3
+707,Romantic,1
+708,Romantic,0
+709,Romantic,3
+710,Romantic,0
+711,Romantic,3
+712,Romantic,2
+713,Romantic,3
+714,Romantic,2
+715,Romantic,3
+716,Romantic,4
+717,Romantic,3
+718,Romantic,2
+719,Romantic,0
+720,Romantic,2
+721,Romantic,0
+722,Romantic,3
+723,Romantic,0
+724,Romantic,0
+725,Romantic,2
+726,Modern,0
+727,Modern,2
+728,Modern,4
+729,Modern,0
+730,Modern,4
+731,Modern,3
+732,Modern,1
+733,Modern,2
+734,Modern,3
+735,Modern,4
+736,Modern,0
+737,Modern,0
+738,Modern,0
+739,Modern,3
+740,Modern,3
+741,Modern,2
+742,Modern,0
+743,Modern,0
+744,Modern,0
+745,Modern,4
+746,Modern,0
+747,Modern,3
+748,Modern,4
+749,Modern,3
+750,Modern,4
+751,Modern,2
+752,Modern,3
+753,Modern,1
+754,Modern,3
+755,Modern,4
+756,Modern,0
+757,Modern,1
+758,Modern,2
+759,Modern,3
+760,Modern,1
+761,Modern,2
+762,Modern,3
+763,Modern,2
+764,Modern,2
+765,Modern,1
+766,Modern,2
+767,Modern,0
+768,Modern,4
+769,Modern,2
+770,Modern,3
+771,Modern,0
+772,Modern,2
+773,Modern,3
+774,Modern,2
+775,Modern,4
+776,Modern,1
+777,Modern,0
+778,Modern,3
+779,Modern,3
+780,Modern,1
+781,Modern,2
+782,Modern,1
+783,Modern,3
+784,Modern,0
+785,Modern,2
+786,Modern,4
+787,Modern,0
+788,Modern,3
+789,Modern,2
+790,Modern,4
+791,Modern,4
+792,Modern,2
+793,Modern,3
+794,Modern,4
+795,Modern,3
+796,Modern,1
+797,Modern,1
+798,Modern,0
+799,Modern,2
+800,Modern,4
+801,Modern,1
+802,Romantic,1
+803,Romantic,4
+804,Romantic,3
+805,Romantic,4
+806,Romantic,4
+807,Romantic,3
+808,Romantic,2
+809,Romantic,3
+810,Romantic,2
+811,Romantic,1
+812,Romantic,1
+813,Romantic,2
+814,Romantic,4
+815,Romantic,2
+816,Romantic,1
+817,Romantic,2
+818,Romantic,3
+819,Romantic,4
+820,Romantic,0
+821,Romantic,2
+822,Romantic,4
+823,Romantic,3
+824,Romantic,0
+825,Romantic,4
+826,Romantic,4
+827,Romantic,0
+828,Romantic,3
+829,Romantic,2
+830,Romantic,2
+831,Romantic,2
+832,Romantic,4
+833,Romantic,3
+834,Romantic,3
+835,Romantic,1
+836,Romantic,4
+837,Romantic,0
+838,Romantic,2
+839,Romantic,0
+840,Romantic,1
+841,Romantic,1
+842,Romantic,4
+843,Romantic,4
+844,Romantic,4
+845,Romantic,4
+846,Romantic,3
+847,Romantic,4
+848,Romantic,2
+849,Romantic,1
+850,Romantic,4
+851,Romantic,4
+852,Romantic,2
+853,Romantic,4
+854,Romantic,1
+855,Romantic,2
+856,Romantic,2
+857,Romantic,2
+858,Romantic,2
+859,Romantic,4
+860,Romantic,4
+861,Romantic,0
+862,Romantic,1
+863,Romantic,1
+864,Romantic,3
+865,Romantic,1
+866,Romantic,3
+867,Romantic,1
+868,Romantic,0
+869,Romantic,0
+870,Romantic,4
+871,Romantic,1
+872,Romantic,2
+873,Romantic,2
+874,Romantic,0
+875,Romantic,0
+876,Romantic,2
+877,Romantic,2
+878,Romantic,1
+879,Romantic,0
+880,Romantic,1
+881,Romantic,2
+882,Romantic,2
+883,Romantic,3
+884,Romantic,3
+885,Romantic,2
+886,Romantic,4
+887,Romantic,1
+888,Romantic,2
+889,Romantic,0
+890,Romantic,4
+891,Romantic,4
+892,Romantic,2
+893,Romantic,0
+894,Romantic,3
+895,Late / Post-Romantic,3
+896,Late / Post-Romantic,0
+897,Late / Post-Romantic,1
+898,Late / Post-Romantic,0
+899,Late / Post-Romantic,2
+900,Late / Post-Romantic,2
+901,Late / Post-Romantic,3
+902,Late / Post-Romantic,0
+903,Late / Post-Romantic,4
+904,Late / Post-Romantic,4
+905,Late / Post-Romantic,3
+906,Late / Post-Romantic,4
+907,Late / Post-Romantic,2
+908,Late / Post-Romantic,3
+909,Late / Post-Romantic,2
+910,Late / Post-Romantic,0
+911,Late / Post-Romantic,4
+912,Late / Post-Romantic,2
+913,Late / Post-Romantic,1
+914,Late / Post-Romantic,4
+915,Late / Post-Romantic,3
+916,Late / Post-Romantic,1
+917,Late / Post-Romantic,4
+918,Late / Post-Romantic,1
+919,Late / Post-Romantic,3
+920,Late / Post-Romantic,0
+921,Late / Post-Romantic,1
+922,Late / Post-Romantic,2
+923,Late / Post-Romantic,2
+924,Late / Post-Romantic,0
+925,Late / Post-Romantic,2
+926,Late / Post-Romantic,0
+927,Late / Post-Romantic,3
+928,Modern,2
+929,Modern,4
+930,Modern,0
+931,Modern,2
+932,Modern,1
+933,Modern,0
+934,Modern,0
+935,Modern,2
+936,Modern,1
+937,Modern,4
+938,Modern,1
+939,Romantic,1
+940,Romantic,0
+941,Romantic,1
+942,Modern,3
+943,Modern,1
+944,Modern,4
+945,Modern,4
+946,Modern,4
+947,Modern,1
+948,Modern,3
+949,Modern,4
+950,Modern,4
+951,Modern,1
+952,Modern,2
+953,Modern,1
+954,Modern,2
+955,Modern,1
+956,Modern,3
+957,Modern,0
+958,Modern,3
+959,Modern,4
+960,Modern,4
+961,Modern,1
+962,Modern,1
+963,Modern,2
+964,Modern,1
+965,Modern,0
+966,Modern,3
+967,Modern,4
+968,Modern,3
+969,Modern,0
+970,Modern,1
+971,Modern,1
+972,Modern,3
+973,Modern,2
+974,Modern,2
+975,Modern,4
+976,Modern,3
+977,Modern,1
+978,Modern,4
+979,Modern,1
+980,Modern,3
+981,Modern,4
+982,Modern,2
+983,Modern,4
+984,Modern,0
+985,Modern,4
+986,Modern,2
+987,Modern,3
+988,Modern,2
+989,Modern,3
+990,Modern,2
+991,Modern,1
+992,Modern,0
+993,Modern,3
+994,Modern,0
+995,Modern,4
+996,Modern,2
+997,Modern,2
+998,Modern,1
+999,Modern,0
+1000,Classical,0
+1001,Classical,3
+1002,Classical,2
+1003,Classical,4
+1004,Classical,0
+1005,Classical,2
+1006,Classical,2
+1007,Classical,0
+1008,Classical,2
+1009,Classical,0
+1010,Classical,2
+1011,Classical,3
+1012,Classical,1
+1013,Classical,0
+1014,Classical,4
+1015,Classical,2
+1016,Classical,4
+1017,Classical,1
+1018,Classical,3
+1019,Classical,3
+1020,Classical,4
+1021,Classical,4
+1022,Classical,4
+1023,Classical,2
+1024,Late / Post-Romantic,0
+1025,Late / Post-Romantic,1
+1026,Late / Post-Romantic,0
+1027,Late / Post-Romantic,1
+1028,Late / Post-Romantic,3
+1029,Late / Post-Romantic,4
+1030,Late / Post-Romantic,1
+1031,Late / Post-Romantic,0
+1032,Late / Post-Romantic,4
+1033,Late / Post-Romantic,1
+1034,Late / Post-Romantic,0
+1035,Late / Post-Romantic,1
+1036,Late / Post-Romantic,1
+1037,Late / Post-Romantic,1
+1038,Late / Post-Romantic,1
+1039,Late / Post-Romantic,2
+1040,Late / Post-Romantic,3
+1041,Late / Post-Romantic,0
+1042,Late / Post-Romantic,1
+1043,Late / Post-Romantic,3
+1044,Late / Post-Romantic,4
+1045,Late / Post-Romantic,4
+1046,Late / Post-Romantic,1
+1047,Late / Post-Romantic,2
+1048,Late / Post-Romantic,3
+1049,Late / Post-Romantic,2
+1050,Late / Post-Romantic,3
+1051,Late / Post-Romantic,2
+1052,Late / Post-Romantic,4
+1053,Late / Post-Romantic,2
+1054,Late / Post-Romantic,3
+1055,Late / Post-Romantic,3
+1056,Late / Post-Romantic,1
+1057,Late / Post-Romantic,0
+1058,Late / Post-Romantic,0
+1059,Late / Post-Romantic,4
+1060,Classical,1
+1061,Classical,2
+1062,Classical,0
+1063,Classical,3
+1064,Classical,1
+1065,Classical,2
+1066,Classical,0
+1067,Classical,3
+1068,Classical,4
+1069,Classical,3
+1070,Classical,0
+1071,Classical,4
+1072,Classical,1
+1073,Classical,1
+1074,Classical,3
+1075,Classical,4
+1076,Classical,2
+1077,Classical,1
+1078,Classical,0
+1079,Classical,2
+1080,Classical,3
+1081,Classical,3
+1082,Classical,1
+1083,Classical,2
+1084,Classical,2
+1085,Classical,0
+1086,Classical,2
+1087,Classical,1
+1088,Classical,4
+1089,Classical,4
+1090,Classical,0
+1091,Classical,4
+1092,Classical,0
+1093,Classical,4
+1094,Classical,1
+1095,Classical,4
+1096,Classical,0
+1097,Classical,0
+1098,Classical,1
+1099,Classical,1
+1100,Classical,4
+1101,Classical,2
+1102,Classical,3
+1103,Classical,0
+1104,Classical,2
+1105,Classical,0
+1106,Classical,4
+1107,Classical,2
+1108,Classical,3
+1109,Classical,1
+1110,Classical,3
+1111,Romantic,3
+1112,Romantic,2
+1113,Romantic,4
+1114,Romantic,1
+1115,Romantic,3
+1116,Romantic,3
+1117,Romantic,0
+1118,Romantic,4
+1119,Romantic,1
+1120,Romantic,0
+1121,Romantic,4
+1122,Romantic,4
+1123,Romantic,4
+1124,Romantic,3
+1125,Romantic,3
+1126,Romantic,1
+1127,Romantic,3
+1128,Romantic,0
+1129,Romantic,1
+1130,Romantic,2
+1131,Romantic,1
+1132,Romantic,4
+1133,Romantic,0
+1134,Romantic,2
+1135,Romantic,4
+1136,Romantic,4
+1137,Romantic,1
+1138,Romantic,3
+1139,Romantic,4
+1140,Romantic,4
+1141,Romantic,1
+1142,Romantic,4
+1143,Romantic,2
+1144,Romantic,2
+1145,Romantic,2
+1146,Romantic,4
+1147,Romantic,3
+1148,Romantic,4
+1149,Romantic,0
+1150,Romantic,4
+1151,Romantic,1
+1152,Romantic,0
+1153,Romantic,4
+1154,Romantic,2
+1155,Romantic,0
+1156,Romantic,1
+1157,Romantic,4
+1158,Romantic,2
+1159,Romantic,1
+1160,Romantic,0
+1161,Romantic,3
+1162,Romantic,4
+1163,Romantic,2
+1164,Romantic,0
+1165,Romantic,0
+1166,Romantic,1
+1167,Romantic,4
+1168,Romantic,4
+1169,Romantic,3
+1170,Romantic,3
+1171,Romantic,0
+1172,Romantic,2
+1173,Romantic,2
+1174,Romantic,1
+1175,Romantic,4
+1176,Romantic,2
+1177,Romantic,0
+1178,Romantic,4
+1179,Romantic,3
+1180,Romantic,3
+1181,Romantic,3
+1182,Romantic,4
+1183,Romantic,2
+1184,Romantic,0
+1185,Romantic,1
+1186,Romantic,4
+1187,Romantic,4
+1188,Romantic,0
+1189,Romantic,1
+1190,Romantic,3
+1191,Romantic,3
+1192,Romantic,2
+1193,Romantic,3
+1194,Romantic,1
+1195,Romantic,2
+1196,Romantic,1
+1197,Romantic,0
+1198,Romantic,4
+1199,Romantic,2
+1200,Romantic,0
+1201,Romantic,4
+1202,Romantic,0
+1203,Romantic,2
+1204,Romantic,2
+1205,Romantic,3
+1206,Romantic,2
+1207,Romantic,3
+1208,Romantic,4
+1209,Romantic,0
+1210,Romantic,3
+1211,Romantic,1
+1212,Romantic,2
+1213,Romantic,1
+1214,Romantic,3
+1215,Romantic,2
+1216,Romantic,2
+1217,Romantic,0
+1218,Romantic,4
+1219,Romantic,3
+1220,Romantic,3
+1221,Romantic,1
+1222,Romantic,0
+1223,Romantic,4
+1224,Romantic,4
+1225,Romantic,1
+1226,Romantic,0
+1227,Romantic,3
+1228,Romantic,2
+1229,Romantic,2
+1230,Romantic,2
+1231,Romantic,1
+1232,Romantic,1
+1233,Romantic,0
+1234,Romantic,4
+1235,Romantic,4
+1236,Romantic,2
+1237,Romantic,3
+1238,Romantic,1
+1239,Romantic,4
+1240,Romantic,0
+1241,Romantic,3
+1242,Romantic,4
+1243,Romantic,3
+1244,Romantic,1
+1245,Romantic,2
+1246,Romantic,4
+1247,Romantic,0
+1248,Romantic,3
+1249,Romantic,2
+1250,Romantic,2
+1251,Romantic,2
+1252,Romantic,0
+1253,Romantic,0
+1254,Romantic,1
+1255,Romantic,4
+1256,Romantic,3
+1257,Romantic,1
+1258,Romantic,4
+1259,Romantic,4
+1260,Romantic,2
+1261,Romantic,3
+1262,Modern,4
+1263,Modern,0
+1264,Modern,0
+1265,Modern,0
+1266,Modern,3
+1267,Modern,2
+1268,Modern,1
+1269,Modern,1
+1270,Modern,1
+1271,Modern,0
+1272,Modern,0
+1273,Modern,2
+1274,Modern,4
+1275,Modern,3
+1276,Modern,0
+1277,Modern,2
+1278,Modern,1
+1279,Modern,3
+1280,Baroque,3
+1281,Baroque,3
+1282,Baroque,2
+1283,Baroque,3
+1284,Baroque,0
+1285,Baroque,0
+1286,Baroque,0
+1287,Baroque,2
+1288,Baroque,1
+1289,Baroque,0
+1290,Baroque,4
+1291,Baroque,4
+1292,Baroque,0
+1293,Baroque,3
+1294,Baroque,2
+1295,Baroque,3
+1296,Baroque,1
+1297,Baroque,4
+1298,Baroque,2
+1299,Baroque,3
+1300,Baroque,4
+1301,Baroque,2
+1302,Baroque,1
+1303,Baroque,2
+1304,Baroque,2
+1305,Baroque,3
+1306,Baroque,4
+1307,Baroque,2
+1308,Baroque,2
+1309,Baroque,3
+1310,Baroque,3
+1311,Baroque,1
+1312,Baroque,4
+1313,Baroque,3
+1314,Baroque,1
+1315,Baroque,3
+1316,Baroque,0
+1317,Baroque,1
+1318,Baroque,2
+1319,Baroque,0
+1320,Baroque,0
+1321,Baroque,3
+1322,Baroque,2
+1323,Romantic,4
+1324,Romantic,1
+1325,Romantic,1
+1326,Romantic,3
+1327,Romantic,0
+1328,Romantic,2
+1329,Romantic,4
+1330,Romantic,2
+1331,Romantic,4
+1332,Romantic,4
+1333,Romantic,2
+1334,Romantic,1
+1335,Romantic,4
+1336,Romantic,2
+1337,Romantic,1
+1338,Romantic,3
+1339,Romantic,0
+1340,Romantic,3
+1341,Romantic,2
+1342,Romantic,2
+1343,Romantic,3
+1344,Romantic,2
+1345,Romantic,3
+1346,Romantic,0
+1347,Romantic,0
+1348,Romantic,2
+1349,Romantic,1
+1350,Romantic,1
+1351,Romantic,2
+1352,Romantic,4
+1353,Romantic,2
+1354,Romantic,1
+1355,Romantic,4
+1356,Romantic,0
+1357,Romantic,1
+1358,Romantic,4
+1359,Romantic,1
+1360,Romantic,1
+1361,Romantic,3
+1362,Romantic,2
+1363,Romantic,0
+1364,Romantic,1
+1365,Romantic,2
+1366,Romantic,0
+1367,Romantic,3
+1368,Romantic,1
+1369,Romantic,4
+1370,Romantic,4
+1371,Romantic,3
+1372,Romantic,1
+1373,Romantic,0
+1374,Romantic,2
+1375,Romantic,3
+1376,Romantic,3
+1377,Romantic,4
+1378,Romantic,2
+1379,Romantic,3
+1380,Romantic,0
+1381,Romantic,4
+1382,Romantic,3
+1383,Romantic,1
+1384,Romantic,1
+1385,Romantic,2
+1386,Romantic,1
+1387,Romantic,0
+1388,Romantic,4
+1389,Romantic,1
+1390,Romantic,4
+1391,Romantic,1
+1392,Romantic,0
+1393,Romantic,2
+1394,Romantic,4
+1395,Romantic,2
+1396,Romantic,4
+1397,Romantic,4
+1398,Romantic,3
+1399,Romantic,3
+1400,Romantic,0
+1401,Late / Post-Romantic,0
+1402,Late / Post-Romantic,3
+1403,Late / Post-Romantic,4
+1404,Late / Post-Romantic,3
+1405,Late / Post-Romantic,1
+1406,Late / Post-Romantic,2
+1407,Late / Post-Romantic,3
+1408,Late / Post-Romantic,1
+1409,Late / Post-Romantic,1
+1410,Romantic,3
+1411,Romantic,0
+1412,Romantic,2
+1413,Romantic,2
+1414,Romantic,1
+1415,Romantic,2
+1416,Romantic,2
+1417,Romantic,4
+1418,Romantic,3
+1419,Romantic,3
+1420,Late / Post-Romantic,3
+1421,Late / Post-Romantic,2
+1422,Late / Post-Romantic,0
+1423,Late / Post-Romantic,0
+1424,Late / Post-Romantic,3
+1425,Late / Post-Romantic,1
+1426,Late / Post-Romantic,4
+1427,Late / Post-Romantic,3
+1428,Late / Post-Romantic,4
+1429,Romantic,2
+1430,Romantic,0
+1431,Romantic,0
+1432,Romantic,1
+1433,Romantic,2
+1434,Baroque,3
+1435,Baroque,0
+1436,Baroque,4
+1437,Baroque,2
+1438,Baroque,3
+1439,Baroque,3
+1440,Baroque,4
+1441,Baroque,1
+1442,Baroque,1
+1443,Baroque,4
+1444,Baroque,4
+1445,Baroque,3
+1446,Baroque,0
+1447,Baroque,1
+1448,Baroque,2
+1449,Baroque,3
+1450,Baroque,2
+1451,Baroque,1
+1452,Baroque,3
+1453,Impressionist,0
+1454,Impressionist,1
+1455,Impressionist,4
+1456,Impressionist,1
+1457,Impressionist,1
+1458,Impressionist,3
+1459,Impressionist,4
+1460,Romantic,3
+1461,Romantic,3
+1462,Romantic,2
+1463,Late / Post-Romantic,2
+1464,Late / Post-Romantic,1
+1465,Late / Post-Romantic,3
+1466,Late / Post-Romantic,0
+1467,Modern,3
+1468,Late / Post-Romantic,2
+1469,Classical,3
+1470,Classical,1
+1471,Classical,3
+1472,Classical,3
+1473,Classical,1
+1474,Classical,1
+1475,Classical,4
+1476,Classical,1
+1477,Classical,3
+1478,Classical,0
+1479,Baroque,4
+1480,Baroque,1
+1481,Baroque,2
+1482,Baroque,1
+1483,Baroque,3
+1484,Baroque,2
+1485,Baroque,0
+1486,Baroque,0
+1487,Baroque,1
+1488,Baroque,4
+1489,Baroque,4
+1490,Baroque,1
+1491,Baroque,1
+1492,Baroque,2
+1493,Baroque,0
+1494,Baroque,4
+1495,Baroque,4
+1496,Baroque,4
+1497,Baroque,3
+1498,Baroque,2
+1499,Baroque,1
+1500,Baroque,0
+1501,Baroque,0
+1502,Romantic,1
+1503,Romantic,0
+1504,Romantic,3
+1505,Romantic,4
+1506,Romantic,3
+1507,Romantic,3
+1508,Romantic,4
+1509,Romantic,3
+1510,Romantic,4
+1511,Romantic,0
+1512,Romantic,1
+1513,Modern,0
+1514,Modern,4
+1515,Modern,1
+1516,Romantic,2
+1517,Romantic,2
+1518,Romantic,3
+1519,Romantic,4
+1520,Romantic,3
+1521,Romantic,1
+1522,Romantic,0
+1523,Romantic,0
+1524,Romantic,4
+1525,Romantic,3
+1526,Romantic,3
+1527,Romantic,2
+1528,Romantic,4
+1529,Romantic,0
+1530,Romantic,1
+1531,Romantic,1
+1532,Romantic,4
+1533,Romantic,4
+1534,Romantic,1
+1535,Romantic,3
+1536,Romantic,4
+1537,Romantic,0
+1538,Romantic,1
+1539,Romantic,1
+1540,Romantic,1
+1541,Romantic,2
+1542,Romantic,0
+1543,Romantic,3
+1544,Romantic,0
+1545,Romantic,2
+1546,Romantic,0
+1547,Romantic,2
+1548,Romantic,0
+1549,Romantic,1
+1550,Romantic,3
+1551,Romantic,3
+1552,Romantic,0
+1553,Romantic,2
+1554,Romantic,0
+1555,Romantic,3
+1556,Romantic,0
+1557,Romantic,2
+1558,Romantic,2
+1559,Romantic,0
+1560,Romantic,2
+1561,Romantic,1
+1562,Romantic,1
+1563,Romantic,2
+1564,Romantic,0
+1565,Romantic,1
+1566,Romantic,4
+1567,Romantic,0
+1568,Romantic,3
+1569,Romantic,3
+1570,Romantic,3
+1571,Romantic,1
+1572,Romantic,3
+1573,Romantic,0
+1574,Romantic,3
+1575,Romantic,0
+1576,Romantic,3
+1577,Romantic,2
+1578,Romantic,1
+1579,Romantic,4
+1580,Romantic,0
+1581,Romantic,1
+1582,Romantic,0
+1583,Romantic,3
+1584,Romantic,4
+1585,Romantic,3
+1586,Romantic,4
+1587,Romantic,0
+1588,Romantic,1
+1589,Romantic,0
+1590,Romantic,0
+1591,Romantic,2
+1592,Romantic,0
+1593,Romantic,1
