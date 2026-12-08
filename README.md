@@ -6,7 +6,7 @@ sliced with music21's *chordify*, the sequence of slices becomes a directed, wei
 network, and 684 network descriptors summarize that network. Class-weighted XGBoost then classifies
 composer and musical period under 5×5 nested cross-validation.
 
-The repository is contains the followings: the two network builders (`chordify`, `chordify_discretized`), the descriptor extractor, the tuning and
+The repository contains the followings: the two network builders (`chordify`, `chordify_discretized`), the descriptor extractor, the tuning and
 evaluation pipeline, the campaign files of the 180 published runs, and their results.
 
 ## Install
