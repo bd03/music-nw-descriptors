@@ -146,7 +146,7 @@ A new dataset needs two files in `data/` and no code changes:
 Then build and extract as above, with `--dataset <name> --data_dir /path/to/<name>`, and write a campaign
 file with `source: <name>` (for example a copy of `experiments/composer_atepp.yaml`). Classes with fewer
 than 10 pieces (`threshold` in the configuration) are dropped, and classes are encoded in birth-year
-order. The samples are used in the order of the feature file (sorted by `perf_id`); a
+order. The samples are used in the order of the feature file (sorted by `perf_id`);
 ## Adding a network building method
 A builder turns one file into a `networkx.DiGraph`. The extractor takes any simple directed graph and calculate
 its topological descriptors. Follow below steps to add a custom network building method.
